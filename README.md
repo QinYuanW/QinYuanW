@@ -22,7 +22,7 @@
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
 | **[shot-subtitle-remover](https://github.com/QinYuanW/shot-subtitle-remover)** | 自动切分镜头，选片后去除画面中的硬字幕和文字水印，逐段审核通过后合成；支持本地运行与 MCP 接入 | `Python` `Video` `MCP` |
-| **[shipian](https://github.com/QinYuanW/shipian)** | 拾片 · 粘贴抖音或视频号链接，批量保存视频、图片和音频；支持网页操作与 MCP 调用 | `Python` `Web UI` `MCP` |
+| **[shepian](https://github.com/QinYuanW/shipian)** | 拾片 · 粘贴抖音或视频号链接，批量保存视频、图片和音频；支持网页操作与 MCP 调用 | `Python` `Web UI` `MCP` |
 | **[xianyu-tool](https://github.com/QinYuanW/xianyu-tool)** | 闲鱼关键词检索与自动触达工具｜Playwright Web 自动化 · Web 控制台 / CLI / 人工确认 · 按卖家查重与限流风控保护 | `Python` `Playwright` `Web UI` `SQLite` |
 
 ---
