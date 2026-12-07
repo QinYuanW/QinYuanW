@@ -1,6 +1,6 @@
-# 你好，我是王汤园（QinTangW）
+# 你好，我是王沁园（QinYuanW）
 
-聚焦 **AI Agent 应用**、**音视频与 MCP 效率工具** 以及 **物联网 / 嵌入式系统** 的全栈与软硬件工程实践。
+聚焦 **AI Agent 应用**、**效率工具与 Web 自动化** 以及 **物联网 / 嵌入式系统** 的全栈与软硬件工程实践。
 
 ---
 
@@ -16,13 +16,14 @@
 
 ---
 
-### 2. 音视频与内容效率工具
-> 按标签查看：[`#media-tools`](https://github.com/search?q=user%3AQinYuanW+topic%3Amedia-tools&type=repositories) · [`#mcp`](https://github.com/search?q=user%3AQinYuanW+topic%3Amcp&type=repositories)
+### 2. 效率工具与自动化
+> 按标签查看：[`#media-tools`](https://github.com/search?q=user%3AQinYuanW+topic%3Amedia-tools&type=repositories) · [`#mcp`](https://github.com/search?q=user%3AQinYuanW+topic%3Amcp&type=repositories) · [`#automation`](https://github.com/search?q=user%3AQinYuanW+topic%3Aautomation&type=repositories)
 
 | 项目 | 简介 | 技术栈 |
 | :--- | :--- | :--- |
 | **[shot-subtitle-remover](https://github.com/QinYuanW/shot-subtitle-remover)** | 自动切分镜头，选片后去除画面中的硬字幕和文字水印，逐段审核通过后合成；支持本地运行与 MCP 接入 | `Python` `Video` `MCP` |
 | **[shipian](https://github.com/QinYuanW/shipian)** | 拾片 · 粘贴抖音或视频号链接，批量保存视频、图片和音频；支持网页操作与 MCP 调用 | `Python` `Web UI` `MCP` |
+| **[xianyu-tool](https://github.com/QinYuanW/xianyu-tool)** | 闲鱼关键词检索与自动触达工具｜Playwright Web 自动化 · Web 控制台 / CLI / 人工确认 · 按卖家查重与限流风控保护 | `Python` `Playwright` `Web UI` `SQLite` |
 
 ---
 
@@ -33,13 +34,14 @@
 | :--- | :--- | :--- |
 | **[iot-paas-platform](https://github.com/QinYuanW/iot-paas-platform)** | 物联网 PaaS 云平台｜ESP32 MQTT over TLS 接入 · EMQX 鉴权与规则引擎 · Kafka 遥测入库 · 物模型动态渲染 · 指令状态机与监控告警 | `Spring Boot 3` `Vue 3` `EMQX` `Kafka` `ESP32` |
 | **[My_IAP_F411](https://github.com/QinYuanW/My_IAP_F411)** | STM32F411CEU6 IAP BootLoader｜Flash 分区管理 · 串口 Ymodem 固件升级 · 向量表校验 · BLE 热跳转 OTA 链路 | `C` `STM32` `Ymodem` `OTA` |
-| **[My_Watch_WeChat_app](https://github.com/QinYuanW/My_Watch_WeChat_app)** | OV Watch 微信小程序控制中心｜BLE 蓝牙控制 STM32 智能手表 · 全量传感器读取 · 背光调节 · RTC 对时 · OTA 升级触发 | `JavaScript` `微信小程序` `BLE` |
+| **[My_Watch_WeChat_app](https://github.com/QinYuanW/My_Watch_WeChat_app)** | OV Watch 微信小程序控制中心｜BLE 蓝牙控制 STM32 智能手表 · 全量传感器读取 · 背光调节 · RTC 对时 · OTA 触发 | `JavaScript` `微信小程序` `BLE` |
 
 ---
 
 ## 技术栈概览
 
 - **AI / Agent**：Python · LangGraph · RAG（BM25 / Embedding / RRF）· MCP · FastAPI
+- **自动化与效率工具**：Playwright · 音视频处理 · Web 控制台 · SQLite
 - **后端与中间件**：Java / Spring Boot · MySQL · Redis · Kafka · EMQX · Docker · Prometheus / Grafana
 - **前端与小程序**：Vue 3 · Element Plus · JavaScript · 微信小程序
 - **嵌入式与硬件**：C · STM32（HAL / IAP / BootLoader）· ESP32（ESP-IDF / MQTT）· BLE
