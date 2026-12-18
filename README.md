@@ -38,10 +38,21 @@
 
 ---
 
+### 4. 移动端交互模拟器
+> 按标签查看：[`#simulator`](https://github.com/search?q=user%3AQinYuanW+topic%3Asimulator&type=repositories) · [`#mobile-ui`](https://github.com/search?q=user%3AQinYuanW+topic%3Amobile-ui&type=repositories)
+
+| 项目 | 简介 | 技术栈 |
+| :--- | :--- | :--- |
+| **[wechat-sim](https://github.com/QinYuanW/wechat-sim)** | 个人微信移动端交互模拟器｜360×800（9:20）画布 · 编辑/预览双模式 · 100+ 本地化头像与 25 组客户对话 ·「新的朋友」好友申请页与自动上拉虚拟键盘 | `React` `TypeScript` `Vite` `Tailwind CSS` `Jotai` |
+| **[wecom-sim](https://github.com/QinYuanW/wecom-sim)** | 企业微信移动端交互模拟器｜360×800（9:20）规格 · 覆盖消息/邮件/文档/工作台/通讯录 · 单聊与外部群聊 · 26 键中文虚拟键盘 · Shift+Z 可视化编辑与大屏嵌入模式 | `React` `TypeScript` `Vite` `Tailwind CSS` `Jotai` |
+| **[douyin-sim](https://github.com/QinYuanW/douyin-sim)** | 抖音移动端界面与交互模拟器｜360×800（9:20）竖屏规格 · 短视频滑动信息流 · 评论区抽屉 · 消息私信列表与个人主页 · 定制本地媒体与矢量图标 | `Vue 3` `TypeScript` `Vite` `Pinia` `Less` |
+
+---
+
 ## 技术栈概览
 
 - **AI / Agent**：Python · LangGraph · RAG（BM25 / Embedding / RRF）· MCP · FastAPI
 - **自动化与效率工具**：Playwright · 音视频处理 · Web 控制台 · SQLite
 - **后端与中间件**：Java / Spring Boot · MySQL · Redis · Kafka · EMQX · Docker · Prometheus / Grafana
-- **前端与小程序**：Vue 3 · Element Plus · JavaScript · 微信小程序
+- **前端与小程序**：React · Vue 3 · TypeScript · Vite · Tailwind CSS · Element Plus · JavaScript · 微信小程序
 - **嵌入式与硬件**：C · STM32（HAL / IAP / BootLoader）· ESP32（ESP-IDF / MQTT）· BLE
